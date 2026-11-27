@@ -1,5 +1,5 @@
-#ifndef __INDICATOR_KEYBOARD_H__
-#define __INDICATOR_KEYBOARD_H__
+#ifndef INDICATOR_KEYBOARD_H
+#define INDICATOR_KEYBOARD_H
 
 #include <ayatana-appindicator.h>
 #include "keyboard.h"
