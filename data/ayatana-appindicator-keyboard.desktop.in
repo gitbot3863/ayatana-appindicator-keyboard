@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Ayatana Appindicator Keyboard
+_Comment=Keyboard layout switcher and settings
+Exec=@CMAKE_INSTALL_FULL_BINDIR@/ayatana-appindicator-keyboard
+OnlyShowIn=MATE;XFCE;Budgie;
+NoDisplay=true
+StartupNotify=false
+Terminal=false
