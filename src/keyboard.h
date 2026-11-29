@@ -6,7 +6,7 @@
 
 G_BEGIN_DECLS
 
-#define KEYBOARD(pObject) (G_TYPE_CHECK_INSTANCE_CAST((pObject), KEYBOARD_TYPE, Keyboard))
+#define KEYBOARD(pObject) (G_TYPE_CHECK_INSTANCE_CAST ((pObject), KEYBOARD_TYPE, Keyboard))
 #define KEYBOARD_TYPE (keyboard_get_type ())
 
 typedef struct
